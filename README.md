@@ -7,3 +7,5 @@ Initially covered topics:
 - git status
 - git commit
 - git log --oneline
+
+As we moved forward we learnt few other things.
